@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Daneeye Driving</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* scroll-gareeyo */
+.navbar {
+    width: 100%;
+    height: 75px;
+    background: #111111;
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+}
+
+.icon {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: default;
+}
+
+.logo {
+    color: #ff7200;
+    font-size: 35px;
+    font-family: Arial;
+}
+
+.logo span {
+    color:#ff7200;;
+}
+
+.icon img {
+    width: 45px;
+    height: 45px;
+}
+
+.menu ul {
+    display: flex;
+    align-items: center;
+}
+
+.menu ul li {
+    list-style: none;
+    margin-left: 35px;
+    font-size: 14px;
+}
+
+.menu ul li a {
+    color: white;
+    font-weight: bold;
+    padding: 8px 18px;
+    border-radius: 30px;
+}
+
+.menu ul li a:hover {
+    background: #ff7200;
+    color: white;
+}
+
+.menu ul li a img {
+    width: 22px;
+    height: 22px;
+    vertical-align: middle;
+    margin-left: 5px;
+}
+
+.main {
+    width: 100%;
+}
+
+.home {
+    display: block;
+    width: 100%;
+    min-height: 100vh; 
+    scroll-margin-top: 75px;
+    background: linear-gradient(to top, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.5) 50%), url(k-orange.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.home h1 {
+    font-family: 'Times New Roman', serif;
+    font-size: 50px;
+    padding-left: 80px;
+    padding-top: 120px;
+    letter-spacing: 2px;
+    color: #ffffff; 
+}
+
+.home span {
+    color: #d35400;
+    font-size: 65px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); 
+}
+
+.home .par {
+    padding-left: 80px;
+    padding-top: 20px;
+    padding-bottom: 25px;
+    letter-spacing: 1.2px;
+    line-height: 32px;
+    font-size: 19px;
+    color: #ffffff; 
+    font-weight: bold; 
+}
+
+.home .cn {
+    width: 160px;
+    height: 40px;
+    background: #ff7200;
+    border: none;
+    margin-left: 80px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: black;
+    font-weight: bold;
+}
+
+.home .cn:hover {
+    background-color: white;
+}
+
+
+
+/* ABOUT SECTION  */
+
+
+.about-section {
+    display: block;
+    padding: 100px 10%;
+    background: #fcf3f6;
+    min-height: 100vh; 
+    scroll-margin-top: 75px;
+}
+
+.about-section .section-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.about-section .about-details {
+    flex: 1;
+    max-width: 550px;
+}
+
+.section-title {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 35px;
+    margin-bottom: 25px;
+    color: black;
+}
+
+.section-title::after {
+    content: "";
+    width: 80px;
+    height: 5px;
+    display: block;
+    background: orange;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+.about-details .text {
+    line-height: 30px;
+    margin-bottom: 30px;
+    text-align: justify;
+    color: black;
+}
+
+.social-link-list {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.social-link {
+    color: orangered;
+    font-size: 25px;
+    transition: 0.3s;
+}
+
+.social-link:hover {
+    color: blue;
+}
+
+.about-section .about-image-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.about-section .about-image {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+@media screen and (max-width: 768px) {
+    .about-section .section-content {
+        flex-direction: column;
+    }
+    .about-section .about-image {
+        width: 280px;
+        height: 280px;
+    }
+    .about-section .about-details {
+        max-width: 100%;
+    }
+}
+
+
+/* TEAM SECTION */
+
+
+.team-section {
+    display: block;
+    width: 100%;
+    min-height: 100vh;
+    background: #fcf3f6;
+    padding: 35px 8% 40px 8%; 
+    scroll-margin-top: 75px; 
+    text-align: center;
+    line-height: 1.5;
+}
+
+.team-section h1 {
+    font-size: 2.3rem;
+    margin: 0 0 8px;
+    color: #333;
+    text-transform: uppercase;
+}
+
+.team-section > p {
+    font-size: 1rem;
+    margin: 0 0 22px;
+    color: #444;
+}
+
+.team-members {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.team-member {
+    background-color: #fcf3f6;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: auto;
+    box-sizing: border-box;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+     box-shadow: 0 8px 20px rgba(255, 114, 0, 0.18); 
+     border: 1px solid rgba(255, 114, 0, 0.25); 
+}
+
+.team-member:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 900px) {
+    .team-members {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .team-members {
+        grid-template-columns: 1fr;
+    }
+}
+
+.team-member .profile-image {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    margin-bottom: 12px;
+    display: inline-block;
+    position: relative;
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.team-member .profile-image:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.team-member h2 {
+    font-size: 1.4rem;
+    margin: 0 0 5px;
+    color: black;
+}
+
+.team-member .role {
+    font-size: 0.95rem;
+    color: #ff7200;
+    margin: 0 0 12px;
+    text-transform: uppercase;
+}
+
+.social-links {
+    margin-bottom: 10px;
+}
+
+.social-links a {
+    color: #007bff;
+    font-size: 1.2rem;
+    margin: 0 5px;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #0056b3;
+}
+
+.team-member .bio {
+    font-size: 0.9rem;
+    color: #666;
+    margin: 0;
+    opacity: 0; 
+    transform: translateY(20px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.team-member:hover .bio {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+
+/*  CONTACT & FOOTER SECTION */
+
+
+.contact-wrapper {
+    display: block;
+    width: 100%;
+    background: #fcf3f6;
+}
+
+.contact-section {
+    padding: 110px 7% 80px;
+    background: #fcf3f6;
+    min-height: calc(100vh - 60px);
+}
+
+.contact-section .section-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 65px;
+    text-transform: uppercase;
+    position: relative;
+    color: #333;
+}
+
+.contact-section .section-title::after {
+    content: "";
+    width: 60px;
+    height: 4px;
+    background: #d35400;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 5px;
+}
+
+.contact-section .section-content {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.contact-info-list {
+    list-style: none;
+    width: 50%;
+    display: block;
+}
+
+.contact-section .contact-info-list .contact-info {
+    display: flex;
+    gap: 18px;
+    margin: 20px 0;
+    align-items: center;
+}
+
+.contact-info-list .contact-info i {
+    font-size: 16px;
+    color: #d35400;
+}
+
+.contact-info-list .contact-info p {
+    font-size: 14px;
+    color: #333;
+}
+
+.contact-section .contact-form {
+    width: 50%;
+}
+
+.contact-section .contact-form .form-input {
+    width: 100%;
+    height: 48px;
+    background: #ffffff;
+    padding: 0 12px;
+    outline: none;
+    margin-bottom: 14px;
+    border-radius: 6px;
+    border: 1px solid #cccccc;
+    font-size: 14px;
+}
+
+.contact-section .contact-form .form-input:focus {
+    border-color: #d35400;
+}
+
+.contact-section .contact-form textarea.form-input {
+    height: 100px;
+    padding: 12px;
+    resize: vertical;
+}
+
+.contact-section .contact-form .submit-button {
+    padding: 10px 26px;
+    margin-top: 5px;
+    color: white;
+    background: #d35400;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 25px;
+    border: 1px solid #d35400;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact-section .contact-form .submit-button:hover {
+    color: #d35400;
+    background: transparent;
+}
+
+.footer-section {
+    padding: 20px 7%;
+    background: #d35400;
+}
+
+.footer-section .section-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-section p,
+.footer-section a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-section .social-link-list {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-section .social-link-list .social-link {
+    font-size: 20px;
+    transition: 0.3s ease;
+}
+
+.footer-section .social-link-list .social-link:hover {
+    color: #222;
+}
+
+.footer-section .policy-link:hover {
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 700px) {
+    .contact-section .section-content {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .contact-info-list,
+    .contact-section .contact-form {
+        width: 100%;
+    }
+    .footer-section .section-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+.course-section {
+  
+    max-width: 1100px;
+    margin: 15px auto 40px auto;
+    padding: 10px 20px;
+    text-align: center;
+}
+
+.course-section h1 {
+    font-size: 2.3rem;
+    margin: 0 0 10px;
+    color: #f36b10;
+}
+
+.course-section p.subtitle {
+    font-size: 1rem;
+    margin: 0 0 35px;
+    color:black;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+@media (max-width: 900px) {
+    .courses-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/*courses*/
+
+
+.empty-section {
+    display: block;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #fcf3f6;
+    padding: 15px 0 40px 0; 
+    scroll-margin-top: 75px;
+}
+
+
+.course-card {
+    background-color: #1b1b1b;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.12);
+    border-color: #ff7200;
+}
+
+.course-card .course-image {
+    width: 100%;
+    height: 135px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-bottom: 12px;
+    display: block;
+    background-color: #e9ecef;
+    transition: transform 0.3s ease;
+}
+
+.course-card:hover .course-image {
+    transform: scale(1.03);
+}
+
+.course-card h2 {
+    font-size: 1.2rem;
+    margin: 0 0 4px;
+    color: #f36b10;
+    transition: color 0.3s ease;
+}
+
+.course-card:hover h2 {
+    color: goldenrod;
+}
+
+.course-card .category {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #ff7200;
+    margin: 0 0 10px;
+    text-transform: uppercase;
+}
+
+.course-card .bio {
+    font-size: 0.88rem;
+    color: #ffffff;
+    margin: 0;
+    line-height: 1.5;
+}
+
+
+/* LOGIN & SIGN UP  */
+
+
+#login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: calc(100vh - 75px); 
+    background: #000000;
+    padding: 40px 20px;
+    scroll-margin-top: 75px;
+}
+
+.wrapper {
+    position: relative;
+    width: 400px;
+    height: 500px;
+    background: #0a0a0a;
+    border: 2px solid #ff7200; /* Midab orange ah si Hue-gu si xooggan ugu muuqdo */
+    box-shadow: 0 0 35px #ff7200; /* Hooska midab leh oo marka la taabto midabbada oo dhan wareejinaya */
+    border-radius: 20px;
+    padding: 40px;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.wrapper:hover {
+    animation: animate 1.5s linear infinite;
+}
+
+@keyframes animate {
+    0% {
+        filter: hue-rotate(0deg);
+    }
+    100% {
+        filter: hue-rotate(360deg);
+    }
+}
+
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    transition: 1s ease-in-out;
+}
+
+.wrapper.active .form-wrapper.sign-in {
+    transform: translateY(-450px);
+}
+
+.wrapper .form-wrapper.sign-up {
+    position: absolute;
+    top: 450px;
+    left: 0;
+    width: 100%;
+}
+
+.wrapper.active .form-wrapper.sign-up {
+    transform: translateY(-450px);
+}
+
+.wrapper h2 {
+    font-size: 30px;
+    color: white;
+    text-align: center;
+}
+
+.input-group {
+    position: relative;
+    margin: 30px 0;
+    border-bottom: 2px solid #fff;
+}
+
+.input-group label {
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: white;
+    pointer-events: none;
+    transition: .5s;
+}
+
+.input-group input {
+    width: 100%;
+    height: 40px;
+    font-size: 16px;
+    color: white;
+    padding: 0 5px;
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+.input-group input:focus~label,
+.input-group input:valid~label {
+    top: -5px;
+    color: #ff7200;
+}
+
+.remember {
+    margin: -5px 0 15px 5px;
+}
+
+.remember label {
+    color: white;
+    font-size: 14px;
+}
+
+.remember label input {
+    accent-color: #ff7200;
+}
+
+.wrapper button {
+    position: relative;
+    width: 100%;
+    height: 40px;
+    background: #ff7200;
+    box-shadow: 0 0 15px #ff7200;
+    font-size: 16px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+}
+
+.signUp-link {
+    font-size: 14px;
+    text-align: center;
+    margin: 15px 0;
+}
+
+.signUp-link p {
+    color: white;
+}
+
+.signUp-link p a {
+    text-decoration: none;
+    color: #ff7200;
+    font-weight: 500;
+}
+
+.signUp-link p a:hover {
+    text-decoration: underline;
+}
+
+</style>
+</head>
+<body>
+
+    <div class="main">
+        <div class="navbar">
+         <div class="icon">
+              <h1 class="logo">Daneeye<span>Driving</span></h1>
+              <img src="icon-orange.png">
+         </div>
+
+            <div class="menu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#course">Courses</a></li>
+                    <li><a href="#team">Team</a></li>
+                     <li><a href="#contact">Contact</a></li>
+                    <li><a href="#login">Register/Login <img src="cart-orange.png"></a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Home -->
+   <section class="home" id="home">
+    <h1>WELCOME To <br>
+        <span>Daneeye Driving</span>
+    </h1>
+
+    <p class="par">
+        Your journey to safe driving starts here <br> 
+        Learn, practice and drive with confidence!
+    </p>
+
+    <a href="#login"><button class="cn">Join US</button></a>
+</section>
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="section-content">
+
+                <!-- About Details - Left Side -->
+                <div class="about-details">
+
+                    <h2 class="section-title">About Us</h2>
+
+                    <p class="text">
+                        Welcome to <strong> Daneeye Driving School</strong>,
+                        where we help people become confident, responsible,
+                        and skilled drivers. Our goal is to provide high-quality
+                        driving lessons in a safe, friendly, and professional
+                        environment.
+
+                        We have experienced instructors who guide students
+                        step by step, from learning basic driving skills to
+                        understanding road signs and traffic rules.
+
+                        At Sky Driving School, your safety is our priority,
+                        and your success is our mission.
+                    </p>
+
+                    <!-- Social Media Icons -->
+                    <div class="social-link-list">
+
+                        <a href="#" class="social-link">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+
+                        <a href="#" class="social-link">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+
+                        <a href="#" class="social-link">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#" class="social-link">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+               
+                <div class="about-image-wrapper">
+
+                    <img src="k-orange.jpg"
+                         class="about-image"
+                         alt="Driving School">
+
+                </div>
+            </div>
+        </section>
+
+
+        <section class="empty-section" id="course">
+ <div class="course-section">
+        <h1>Our Available Courses</h1>
+        <p class="subtitle">Explore our top-rated courses designed to build your future skills.</p>
+
+        <div class="courses-grid">
+            <!-- Course 1 -->
+            <div class="course-card">
+                <img src="k.jpg" alt="Beginner Driving" class="course-image">
+                <h2>1.<u> Beginner Driving </u></h2>
+                <p class="bio"><big>Learn the basic skills of driving, 
+                    including starting, stopping, steering, and 
+                    controlling a car safely. Perfect for beginners 
+                    with no  driving experience. </big></p>
+            </div>
+
+            <!-- Course 2 -->
+            <div class="course-card">
+                <img src="m.jpg" alt="Advanced Driving" class="course-image">
+                <h2>2.Advanced Driving</h2>
+                <p class="bio"><big>Improve your driving skills through advanced
+                               techniques, road safety, parking, and handling
+                               different driving situations.</big></p>
+            </div>
+            
+            <!-- Course 4 -->
+            <div class="course-card">
+                <img src="o.jpg" alt="Car Oil Changing" class="course-image">
+                <h2>4.Car Oil Changing</h2>
+                <p class="bio"><big>Learn how to check engine oil, understand oil
+                 types, and change car oil to keep your vehicle in good condition.</big></p>
+            </div>
+
+            <!-- Course 3 -->
+            <div class="course-card">
+                <img src="Traffic Signs and Symbols with Name (1).jpg" alt="Traffic Signs" class="course-image">
+                <h2>3.Traffic Signs</h2>
+                <p class="bio"><big>Learn the meaning of different road signs, 
+                    traffic lights, and road markings to understand traffic 
+                    rules and drive safely.</big></p>
+            </div>
+        </div>
+    </div>
+
+
+
+        </section>
+
+
+           <!-- TEAM SECTION -->
+    <section class="team-section" id="team">
+        <h1>our team</h1>
+        <p>meet the talented individuals behind our success.</p>
+
+        <div class="team-members">
+            <!-- team member 1 -->
+             <div class="team-member">
+      <img src="sawirka_ardayga.png" alt="Mowliith Elmi" class="profile-image">
+      <h2>Mr Mowliith Elmi</h2>
+      <p class="role">CEO Of Company</p>
+
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+
+      <p class="bio">
+        Mr Mowliith Elmi is the visionary leader of our company, driving innovation and growth.
+      </p>
+    </div>
+
+    <div class="team-member">
+      <img src="sawirka_ardayga.png" alt="Mohamed Subeer" class="profile-image">
+      <h2>Mr Mohamed Subeer</h2>
+      <p class="role">Manager</p>
+
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+
+      <p class="bio">
+        Mr Mohamed Subeer is the manager of Sky Driving School.
+      </p>
+    </div>
+
+    <div class="team-member">
+      <img src="sawirka_ardayga.png" alt="Mohamed Saed" class="profile-image">
+      <h2>Mr Mohamed Saed</h2>
+      <p class="role">Driving Teacher</p>
+
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+
+      <p class="bio">
+        Mr Mohamed Saed is an experienced driving teacher.
+      </p>
+    </div>
+
+    <div class="team-member">
+      <img src="sawirka_ardayga.png" alt="Jibriil Abdi" class="profile-image">
+      <h2>Mr Jibriil Abdi</h2>
+      <p class="role">Mechanical Teacher</p>
+
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+
+      <p class="bio">
+        Mr Jibriil Abdi Mahmoud is our mechanical teacher.
+      </p>
+    </div>
+
+        </div>
+    </section>
+    <!-- CONTACT & FOOTER SECTION -->
+    <div class="contact-wrapper" id="contact">
+        <section class="contact-section">
+            <h2 class="section-title">Contact Us</h2>
+
+            <div class="section-content">
+                <ul class="contact-info-list">
+                    <li class="contact-info">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p>hargeisa,26june,150</p>
+                    </li>
+                    <li class="contact-info">
+                        <i class="fa-solid fa-envelope"></i>
+                        <p>skydriving@gmail.com</p>
+                    </li>
+                    <li class="contact-info">
+                        <i class="fa-solid fa-phone"></i>
+                        <p>(252) 63-###########</p>
+                    </li>
+                    <li class="contact-info">
+                        <i class="fa-solid fa-globe"></i>
+                        <p>https://Daneeyedrivinschool.com</p>
+                    </li>
+                </ul>
+
+                <form action="#" class="contact-form">
+                    <input type="text" placeholder="Your name" class="form-input" required>
+                    <input type="email" placeholder="Your email" class="form-input" required>
+                    <textarea placeholder="Your message" class="form-input" required></textarea>
+                    <button type="submit" class="submit-button">Submit</button>
+                </form>
+            </div>
+        </section>
+
+        <footer class="footer-section">
+            <div class="section-content">
+                <p class="copyright-text">@ 2024 Driving Car</p>
+
+                <div class="social-link-list">
+                    <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+
+                <p class="policy-text">
+                    <a href="#" class="policy-link">Privacy policy</a>
+                    <span class="separator"> | </span>
+                    <a href="#" class="policy-link">Refund policy</a>
+                </p>
+            </div>
+        </footer>
+    </div>
+        <section id="login">
+    <div class="wrapper">
+        <div class="form-wrapper sign-in">
+            <form action="#">
+                <h2>Login</h2>
+                <div class="input-group">
+                    <input type="text" required>
+                    <label>username</label>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" required>
+                    <label>password</label>
+                </div>
+
+                <div class="remember">
+                    <label><input type="checkbox"> Remember</label>
+                </div>
+
+                <button type="submit">Login</button>
+
+                <div class="signUp-link">
+                    <p>Don't have an account? <a href="javascript:void(0)" class="signUpBtn-link">Sign Up</a></p>
+                </div>
+            </form>
+        </div>
+
+        <div class="form-wrapper sign-up">
+            <form action="#">
+                <h2>Sign up</h2>
+                <div class="input-group">
+                    <input type="text" required>
+                    <label>username</label>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" required>
+                    <label>Email</label>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" required>
+                    <label>password</label>
+                </div>
+
+                <div class="remember">
+                    <label><input type="checkbox"> I agree to the terms &amp; condition</label>
+                </div>
+
+                <button type="submit">Sign Up</button>
+
+                <div class="signUp-link">
+                    <p>Already have an account? <a href="javascript:void(0)" class="signInBtn-link">Sign In</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+    </div>
+
+            <!-- Dhammaadka qaybta Login-ka -->
+        </section>
+    </div>
+
+    
+    <script>
+        const signInBtnLink = document.querySelector('.signInBtn-link');
+        const signUpBtnLink = document.querySelector('.signUpBtn-link');
+        const wrapper = document.querySelector('.wrapper');
+
+        signUpBtnLink.addEventListener('click', () => {
+            wrapper.classList.toggle('active');
+        });
+
+        signInBtnLink.addEventListener('click', () => {
+            wrapper.classList.toggle('active');
+        });
+    </script>
+
+
+
+</body>
+</html>
